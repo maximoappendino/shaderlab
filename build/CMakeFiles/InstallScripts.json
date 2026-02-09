@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/maximo/Vibing/vulkan/shaderlab/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

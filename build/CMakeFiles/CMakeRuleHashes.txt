@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+d6f60a2faa007d55cc633232ba3b7a95 /home/maximo/Vibing/vulkan/shaderlab/shaders_compiled/triangle.frag.spv
+fb91c44d72756f65de44f67de8c0c79a /home/maximo/Vibing/vulkan/shaderlab/shaders_compiled/triangle.vert.spv
+7f0b34be07c7366eb6e7d05bbae7e8f1 CMakeFiles/compile_shaders

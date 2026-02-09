@@ -1,0 +1,4 @@
+/home/maximo/Vibing/vulkan/shaderlab/build/CMakeFiles/shaderlab.dir
+/home/maximo/Vibing/vulkan/shaderlab/build/CMakeFiles/compile_shaders.dir
+/home/maximo/Vibing/vulkan/shaderlab/build/CMakeFiles/edit_cache.dir
+/home/maximo/Vibing/vulkan/shaderlab/build/CMakeFiles/rebuild_cache.dir
